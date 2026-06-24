@@ -1,36 +1,104 @@
-<html>
-
+<!DOCTYPE html>
+<html lang="th">
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width" />
-    <title>Title</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ดาราศาสตร์ที่ฉันสนใจ</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    background:#f4f4f4;
+    line-height:1.6;
+}
+
+header{
+    background:#1e3a8a;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+section{
+    background:white;
+    margin:20px;
+    padding:20px;
+    border-radius:10px;
+}
+
+button{
+    padding:10px 20px;
+    cursor:pointer;
+}
+
+footer{
+    background:#1e3a8a;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+</style>
 </head>
 
 <body>
-    <header>
-        <h1>Header</h1>
-    </header>
-    <article>
-        <section>
-            <h2>Section 1</h2>
-            <ul>
-                <li>list item 67</li>
-                <li>list item 6767</li>
-                <li>6767676767</li>
-            </ul>
-        </section>
 
-        <section>
-            <h2>Section 2</h2>
-            <p>paragraph</p>
+<header>
+    <h1>ดาราศาสตร์ที่ฉันสนใจ</h1>
+    <p>เว็บไซต์แนะนำความรู้พื้นฐานเกี่ยวกับดาราศาสตร์</p>
+</header>
 
-            <p>
-                paragraph
-                <a href="https://www.google.com" target="_blank">link</a>
-            </p>
-        </section>
-    </article>
+<section>
+    <h2>เกี่ยวกับดาราศาสตร์</h2>
+    <p>
+        ดาราศาสตร์เป็นศาสตร์ที่ศึกษาดาวเคราะห์ ดาวฤกษ์ กาแล็กซี
+        และเอกภพทั้งหมด
+    </p>
+</section>
+
+<section>
+    <h2>สิ่งที่ฉันสนใจ</h2>
+    <ul>
+        <li>หลุมดำ</li>
+        <li>กาแล็กซีทางช้างเผือก</li>
+        <li>พลังงานมืด</li>
+    </ul>
+</section>
+
+<section>
+    <h2>รูปภาพตัวอย่าง</h2>
+    <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564"
+         width="300">
+    <p>เครดิตภาพ: Unsplash</p>
+</section>
+
+<section>
+    <h2>ข้อมูลเพิ่มเติม</h2>
+
+    <button onclick="showInfo()">
+        แสดง/ซ่อนข้อมูล
+    </button>
+
+    <p id="extra" style="display:none;">
+        เอกภพมีอายุประมาณ 13.8 พันล้านปี
+    </p>
+</section>
+
+<footer>
+    <p>จัดทำโดย ชื่อ-สกุล ชั้น เลขที่</p>
+</footer>
+
+<script>
+function showInfo(){
+    let x = document.getElementById("extra");
+
+    if(x.style.display === "none"){
+        x.style.display = "block";
+    }else{
+        x.style.display = "none";
+    }
+}
+</script>
+
 </body>
-<footer>Footer</footer>
-
 </html>
